@@ -1,7 +1,7 @@
-Utilities
-- Install Dotnet Global
+# Utilities
+## - Install Dotnet Global
  dotnet tool install --global dotnet-ef
--LunchSettings
+## -LunchSettings
     "RidderSettingsDebbugger": {
       "commandName": "Project",
       "environmentVariables": {
@@ -9,6 +9,6 @@ Utilities
       },
       "applicationUrl": "http://localhost:5000"
     }
--Connection Strings
+## -Connection Strings
     "DefaultDatabase.local3": "Server=.\\SQLEXPRESS; Database=CLAIMS_ART; Trusted_Connection=True;",
     "DefaultDatabase.local4": "Server=(local);Database=CLAIMS_ART;Trusted_Connection=True;MultipleActiveResultSets=true;Application Name=ClaimsServiceART"
