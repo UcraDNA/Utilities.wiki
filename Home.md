@@ -1,6 +1,6 @@
 # Utilities
-## - Install Dotnet Global
- dotnet tool install --global dotnet-ef
+## Install Dotnet Global
+ - dotnet tool install --global dotnet-ef
 ## -LunchSettings
     "RidderSettingsDebbugger": {
       "commandName": "Project",
