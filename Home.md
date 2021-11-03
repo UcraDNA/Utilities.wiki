@@ -10,5 +10,8 @@
       "applicationUrl": "http://localhost:5000"
     }
 ## -Connection Strings
-    "DefaultDatabase.local3": "Server=.\\SQLEXPRESS; Database=CLAIMS_ART; Trusted_Connection=True;",
-    "DefaultDatabase.local4": "Server=(local);Database=CLAIMS_ART;Trusted_Connection=True;MultipleActiveResultSets=true;Application Name=ClaimsServiceART"
+    "DefaultDatabase.local3": "Server=.\\SQLEXPRESS; Database=DatabaseName; Trusted_Connection=True;",
+    "DefaultDatabase.local4": "Server=(local);Database=DatabaseName;Trusted_Connection=True;MultipleActiveResultSets=true;Application Name=SolutionName"
+
+## Reseed ID
+    -DBCC CHECKIDENT ('[TestTable]', RESEED, 0);
