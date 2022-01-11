@@ -15,7 +15,7 @@
     "DefaultDatabase.local4": "Server=(local);Database=DatabaseName;Trusted_Connection=True;MultipleActiveResultSets=true;Application Name=SolutionName"
 
 ## Reseed ID
-    -DBCC CHECKIDENT ('[TestTable]', RESEED, 0);
+    DBCC CHECKIDENT ('[TestTable]', RESEED, 0);
 
 ## Migrations
      dotnet ef migrations add MigrationName
