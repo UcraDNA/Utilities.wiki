@@ -21,3 +21,8 @@
      dotnet ef migrations add MigrationName
      dotnet ef migrations remove MigrationName or nothing to remove last migration
 
+## Cake
+    dotnet cake --target=publicar
+    dotnet cake
+
+
