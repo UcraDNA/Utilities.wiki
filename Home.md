@@ -2,7 +2,7 @@
 
 ## -Install Dotnet Global
     dotnet tool install --global dotnet-ef
-## -LunchSettings
+## -LaunchSettings
     "RidderSettingsDebbugger": {
       "commandName": "Project",
       "environmentVariables": {
