@@ -20,6 +20,7 @@
 ## Migrations
      dotnet ef migrations add MigrationName
      dotnet ef migrations remove MigrationName or nothing to remove last migration
+     dotnet ef migrations script MigrationName  -o archivoNombre.sql
 
 ## Cake Publish
     dotnet cake --target=publicar
